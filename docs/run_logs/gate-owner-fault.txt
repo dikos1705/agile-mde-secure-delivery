@@ -1,0 +1,9 @@
+$ python run_experiment.py --gate --fault M04_update_owner
+{
+  "gate_passed": false,
+  "errors": [
+    "implementation_mismatch:G010"
+  ]
+}
+
+Exit code: 1

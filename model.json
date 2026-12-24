@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "project": "Synthetic used-car service",
+  "default_decision": "allow_if_all_applicable_requirements_hold",
+  "requirements": [
+    {"id":"SEC-01","story":"US-01","description":"Authenticate requests","operations":["update","reserve","cancel"],"any":[{"authenticated":true}]},
+    {"id":"SEC-02","story":"US-01","description":"Keep requests within the principal tenant","operations":["update","reserve","cancel"],"any":[{"same_tenant":true}]},
+    {"id":"SEC-03","story":"US-02","description":"Only sellers and administrators update listings","operations":["update"],"any":[{"role":["seller","admin"]}]},
+    {"id":"SEC-04","story":"US-02","description":"Sellers update their own listing; administrators may update any listing in their tenant","operations":["update"],"any":[{"role":"admin"},{"owner_match":true}]},
+    {"id":"SEC-05","story":"US-03","description":"Only buyers reserve listings","operations":["reserve"],"any":[{"role":"buyer"}]},
+    {"id":"SEC-06","story":"US-03","description":"Only active listings can be reserved","operations":["reserve"],"any":[{"state":"active"}]},
+    {"id":"SEC-07","story":"US-03","description":"Buyers cannot reserve their own listings","operations":["reserve"],"any":[{"owner_match":false}]},
+    {"id":"SEC-08","story":"US-04","description":"Only the reservation buyer or tenant administrator cancels a reservation","operations":["cancel"],"any":[{"role":"admin"},{"role":"buyer","owner_match":true}]},
+    {"id":"SEC-09","story":"US-04","description":"Only pending reservations can be cancelled","operations":["cancel"],"any":[{"state":"pending"}]}
+  ],
+  "domains": [
+    {"operation":"update","role":["buyer","seller","admin"],"authenticated":[true,false],"same_tenant":[true,false],"owner_match":[true,false],"state":["draft"]},
+    {"operation":"reserve","role":["buyer","seller","admin"],"authenticated":[true,false],"same_tenant":[true,false],"owner_match":[true,false],"state":["active","archived"]},
+    {"operation":"cancel","role":["buyer","seller","admin"],"authenticated":[true,false],"same_tenant":[true,false],"owner_match":[true,false],"state":["pending","confirmed"]}
+  ],
+  "implementation_artifact":"service.py",
+  "test_artifact":"generated_cases.json",
+  "stories":["US-01","US-02","US-03","US-04"]
+}

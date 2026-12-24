@@ -1,0 +1,236 @@
+{
+  "captured_utc": "2026-12-24T21:41:14.457810+00:00",
+  "runs": [
+    {
+      "name": "experiment",
+      "command": "python run_experiment.py",
+      "expected_exit": 0,
+      "actual_exit": 0,
+      "output": {
+        "study_type": "Assistant-prepared synthetic deterministic proof of concept",
+        "python_version": "3.12.16",
+        "python_implementation": "CPython",
+        "company_data": false,
+        "requirements": 9,
+        "stories": 4,
+        "generated_cases": 120,
+        "oracle_cases": 24,
+        "oracle_disagreements": 0,
+        "suites": {
+          "manual_24": {
+            "tests": 24,
+            "allow_cases": 5,
+            "deny_cases": 19,
+            "correct_passes": 24,
+            "mutants_detected": 9,
+            "mutants_total": 9,
+            "detected": [
+              "M01_authentication",
+              "M02_tenant",
+              "M03_update_role",
+              "M04_update_owner",
+              "M05_reserve_role",
+              "M06_reserve_state",
+              "M07_self_reservation",
+              "M08_cancel_owner_role",
+              "M09_cancel_state"
+            ]
+          },
+          "model_budget_24": {
+            "tests": 24,
+            "allow_cases": 7,
+            "deny_cases": 17,
+            "correct_passes": 24,
+            "mutants_detected": 9,
+            "mutants_total": 9,
+            "detected": [
+              "M01_authentication",
+              "M02_tenant",
+              "M03_update_role",
+              "M04_update_owner",
+              "M05_reserve_role",
+              "M06_reserve_state",
+              "M07_self_reservation",
+              "M08_cancel_owner_role",
+              "M09_cancel_state"
+            ]
+          },
+          "model_full_120": {
+            "tests": 120,
+            "allow_cases": 7,
+            "deny_cases": 113,
+            "correct_passes": 120,
+            "mutants_detected": 9,
+            "mutants_total": 9,
+            "detected": [
+              "M01_authentication",
+              "M02_tenant",
+              "M03_update_role",
+              "M04_update_owner",
+              "M05_reserve_role",
+              "M06_reserve_state",
+              "M07_self_reservation",
+              "M08_cancel_owner_role",
+              "M09_cancel_state"
+            ]
+          }
+        },
+        "invalid_fixtures": {
+          "missing_story": [
+            "missing_story_mapping:SEC-01"
+          ],
+          "missing_test_artifact": [
+            "schema:unsafe_or_missing_artifact_path:test_artifact"
+          ],
+          "contradictory_authentication": [
+            "oracle_disagreement:O01",
+            "oracle_disagreement:O02",
+            "oracle_disagreement:O04",
+            "oracle_disagreement:O07",
+            "oracle_disagreement:O09",
+            "oracle_disagreement:O14",
+            "oracle_disagreement:O17",
+            "oracle_disagreement:O18",
+            "oracle_disagreement:O23"
+          ],
+          "tenant_policy_drift": [
+            "no_isolated_negative_witness:SEC-02",
+            "oracle_disagreement:O05",
+            "oracle_disagreement:O08",
+            "oracle_disagreement:O15",
+            "oracle_disagreement:O24"
+          ]
+        },
+        "invalid_fixtures_rejected": 4,
+        "valid_model_gate_passed": true,
+        "faulty_implementation_gates_rejected": 9,
+        "tampered_generated_artifact_rejected": true,
+        "automatically_mapped_requirements": 9,
+        "execution_rows": 1680,
+        "full_suite_mismatches_by_mutant": {
+          "M01_authentication": 7,
+          "M02_tenant": 7,
+          "M03_update_role": 1,
+          "M04_update_owner": 1,
+          "M05_reserve_role": 2,
+          "M06_reserve_state": 1,
+          "M07_self_reservation": 1,
+          "M08_cancel_owner_role": 3,
+          "M09_cancel_state": 3
+        }
+      }
+    },
+    {
+      "name": "verification",
+      "command": "python verify_prototype.py",
+      "expected_exit": 0,
+      "actual_exit": 0,
+      "output": {
+        "structural_checks": {
+          "unsupported_operation": true,
+          "unsupported_role": true,
+          "wrong_operation_state": true,
+          "non_boolean_authentication": true,
+          "missing_domain_field": true,
+          "empty_requirement_operations": true,
+          "unknown_clause_field": true,
+          "unsupported_operator": true,
+          "missing_requirements": true,
+          "unsupported_default": true,
+          "parent_path": true,
+          "absolute_path": true,
+          "windows_absolute_path": true,
+          "windows_drive_relative_path": true,
+          "artifact_empty_list": true,
+          "artifact_zero": true,
+          "artifact_false": true,
+          "artifact_null": true,
+          "artifact_empty_string": true,
+          "non_object_model": true,
+          "missing_artifact_files": true,
+          "model_hash_matches_input": true,
+          "artifact_hashes_match_files": true
+        },
+        "structural_checks_passed": 23,
+        "cli_checks": [
+          {
+            "arguments": [],
+            "expected_exit_code": 0,
+            "actual_exit_code": 0
+          },
+          {
+            "arguments": [
+              "--fault",
+              "M04_update_owner"
+            ],
+            "expected_exit_code": 1,
+            "actual_exit_code": 1
+          },
+          {
+            "arguments": [
+              "--model",
+              "C:\\Users\\Vladislav\\Documents\\ChatGPT\\\u0414\u0438\u0441\u0441\u0435\u0440\u0442\u0430\u0446\u0438\u044f\\github_publish\\fixtures\\missing_story.json"
+            ],
+            "expected_exit_code": 1,
+            "actual_exit_code": 1
+          },
+          {
+            "arguments": [
+              "--model",
+              "C:\\Users\\Vladislav\\Documents\\ChatGPT\\\u0414\u0438\u0441\u0441\u0435\u0440\u0442\u0430\u0446\u0438\u044f\\github_publish\\fixtures\\contradictory_authentication.json"
+            ],
+            "expected_exit_code": 1,
+            "actual_exit_code": 1
+          },
+          {
+            "arguments": [
+              "--artifact",
+              "C:\\Users\\Vladislav\\Documents\\ChatGPT\\\u0414\u0438\u0441\u0441\u0435\u0440\u0442\u0430\u0446\u0438\u044f\\github_publish\\fixtures\\altered_generated_cases.json"
+            ],
+            "expected_exit_code": 1,
+            "actual_exit_code": 1
+          },
+          {
+            "arguments": [
+              "--model",
+              "C:\\Users\\VLADIS~1\\AppData\\Local\\Temp\\tmp03lou2q2\\missing.json"
+            ],
+            "expected_exit_code": 1,
+            "actual_exit_code": 1
+          },
+          {
+            "arguments": [
+              "--model",
+              "C:\\Users\\VLADIS~1\\AppData\\Local\\Temp\\tmp03lou2q2\\invalid.json"
+            ],
+            "expected_exit_code": 1,
+            "actual_exit_code": 1
+          }
+        ],
+        "cli_checks_passed": 7
+      }
+    },
+    {
+      "name": "gate-valid",
+      "command": "python run_experiment.py --gate --artifact generated_cases.json",
+      "expected_exit": 0,
+      "actual_exit": 0,
+      "output": {
+        "gate_passed": true,
+        "errors": []
+      }
+    },
+    {
+      "name": "gate-owner-fault",
+      "command": "python run_experiment.py --gate --fault M04_update_owner",
+      "expected_exit": 1,
+      "actual_exit": 1,
+      "output": {
+        "gate_passed": false,
+        "errors": [
+          "implementation_mismatch:G010"
+        ]
+      }
+    }
+  ]
+}

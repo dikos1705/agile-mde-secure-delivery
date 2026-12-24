@@ -1,0 +1,24 @@
+name: Reproduce experiment
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7.0.1
+      - uses: actions/setup-python@v7.1.0
+        with:
+          python-version: '3.12'
+      - name: Regenerate experiment results
+        run: python run_experiment.py
+      - name: Verify structure, evidence hashes and expected CLI exits
+        run: python verify_prototype.py
+      - name: Verify saved generated artifact
+        run: python run_experiment.py --gate --artifact generated_cases.json

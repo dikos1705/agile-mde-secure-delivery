@@ -1,0 +1,3 @@
+# Preserve the exact artifact bytes used by recorded evidence hashes.
+* -text
+*.jpg binary

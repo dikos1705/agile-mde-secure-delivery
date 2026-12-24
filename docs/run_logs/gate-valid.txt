@@ -1,0 +1,7 @@
+$ python run_experiment.py --gate --artifact generated_cases.json
+{
+  "gate_passed": true,
+  "errors": []
+}
+
+Exit code: 0

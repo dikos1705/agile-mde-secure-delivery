@@ -1,0 +1,84 @@
+{
+  "structural_checks": {
+    "unsupported_operation": true,
+    "unsupported_role": true,
+    "wrong_operation_state": true,
+    "non_boolean_authentication": true,
+    "missing_domain_field": true,
+    "empty_requirement_operations": true,
+    "unknown_clause_field": true,
+    "unsupported_operator": true,
+    "missing_requirements": true,
+    "unsupported_default": true,
+    "parent_path": true,
+    "absolute_path": true,
+    "windows_absolute_path": true,
+    "windows_drive_relative_path": true,
+    "artifact_empty_list": true,
+    "artifact_zero": true,
+    "artifact_false": true,
+    "artifact_null": true,
+    "artifact_empty_string": true,
+    "non_object_model": true,
+    "missing_artifact_files": true,
+    "model_hash_matches_input": true,
+    "artifact_hashes_match_files": true
+  },
+  "structural_checks_passed": 23,
+  "cli_checks": [
+    {
+      "arguments": [],
+      "expected_exit_code": 0,
+      "actual_exit_code": 0
+    },
+    {
+      "arguments": [
+        "--fault",
+        "M04_update_owner"
+      ],
+      "expected_exit_code": 1,
+      "actual_exit_code": 1
+    },
+    {
+      "arguments": [
+        "--model",
+        "C:\\Users\\Vladislav\\Documents\\ChatGPT\\\u0414\u0438\u0441\u0441\u0435\u0440\u0442\u0430\u0446\u0438\u044f\\github_publish\\fixtures\\missing_story.json"
+      ],
+      "expected_exit_code": 1,
+      "actual_exit_code": 1
+    },
+    {
+      "arguments": [
+        "--model",
+        "C:\\Users\\Vladislav\\Documents\\ChatGPT\\\u0414\u0438\u0441\u0441\u0435\u0440\u0442\u0430\u0446\u0438\u044f\\github_publish\\fixtures\\contradictory_authentication.json"
+      ],
+      "expected_exit_code": 1,
+      "actual_exit_code": 1
+    },
+    {
+      "arguments": [
+        "--artifact",
+        "C:\\Users\\Vladislav\\Documents\\ChatGPT\\\u0414\u0438\u0441\u0441\u0435\u0440\u0442\u0430\u0446\u0438\u044f\\github_publish\\fixtures\\altered_generated_cases.json"
+      ],
+      "expected_exit_code": 1,
+      "actual_exit_code": 1
+    },
+    {
+      "arguments": [
+        "--model",
+        "C:\\Users\\VLADIS~1\\AppData\\Local\\Temp\\tmp03lou2q2\\missing.json"
+      ],
+      "expected_exit_code": 1,
+      "actual_exit_code": 1
+    },
+    {
+      "arguments": [
+        "--model",
+        "C:\\Users\\VLADIS~1\\AppData\\Local\\Temp\\tmp03lou2q2\\invalid.json"
+      ],
+      "expected_exit_code": 1,
+      "actual_exit_code": 1
+    }
+  ],
+  "cli_checks_passed": 7
+}

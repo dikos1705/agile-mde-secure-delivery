@@ -1,0 +1,3205 @@
+[
+  {
+    "id": "G001",
+    "request": {
+      "operation": "update",
+      "role": "buyer",
+      "authenticated": true,
+      "same_tenant": true,
+      "owner_match": true,
+      "state": "draft"
+    },
+    "expected": true,
+    "requirements": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-03",
+      "SEC-04"
+    ],
+    "passed": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-04"
+    ],
+    "violated": [
+      "SEC-03"
+    ]
+  },
+  {
+    "id": "G002",
+    "request": {
+      "operation": "update",
+      "role": "buyer",
+      "authenticated": true,
+      "same_tenant": true,
+      "owner_match": false,
+      "state": "draft"
+    },
+    "expected": false,
+    "requirements": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-03",
+      "SEC-04"
+    ],
+    "passed": [
+      "SEC-01",
+      "SEC-02"
+    ],
+    "violated": [
+      "SEC-03",
+      "SEC-04"
+    ]
+  },
+  {
+    "id": "G003",
+    "request": {
+      "operation": "update",
+      "role": "buyer",
+      "authenticated": true,
+      "same_tenant": false,
+      "owner_match": true,
+      "state": "draft"
+    },
+    "expected": false,
+    "requirements": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-03",
+      "SEC-04"
+    ],
+    "passed": [
+      "SEC-01",
+      "SEC-04"
+    ],
+    "violated": [
+      "SEC-02",
+      "SEC-03"
+    ]
+  },
+  {
+    "id": "G004",
+    "request": {
+      "operation": "update",
+      "role": "buyer",
+      "authenticated": true,
+      "same_tenant": false,
+      "owner_match": false,
+      "state": "draft"
+    },
+    "expected": false,
+    "requirements": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-03",
+      "SEC-04"
+    ],
+    "passed": [
+      "SEC-01"
+    ],
+    "violated": [
+      "SEC-02",
+      "SEC-03",
+      "SEC-04"
+    ]
+  },
+  {
+    "id": "G005",
+    "request": {
+      "operation": "update",
+      "role": "buyer",
+      "authenticated": false,
+      "same_tenant": true,
+      "owner_match": true,
+      "state": "draft"
+    },
+    "expected": false,
+    "requirements": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-03",
+      "SEC-04"
+    ],
+    "passed": [
+      "SEC-02",
+      "SEC-04"
+    ],
+    "violated": [
+      "SEC-01",
+      "SEC-03"
+    ]
+  },
+  {
+    "id": "G006",
+    "request": {
+      "operation": "update",
+      "role": "buyer",
+      "authenticated": false,
+      "same_tenant": true,
+      "owner_match": false,
+      "state": "draft"
+    },
+    "expected": false,
+    "requirements": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-03",
+      "SEC-04"
+    ],
+    "passed": [
+      "SEC-02"
+    ],
+    "violated": [
+      "SEC-01",
+      "SEC-03",
+      "SEC-04"
+    ]
+  },
+  {
+    "id": "G007",
+    "request": {
+      "operation": "update",
+      "role": "buyer",
+      "authenticated": false,
+      "same_tenant": false,
+      "owner_match": true,
+      "state": "draft"
+    },
+    "expected": false,
+    "requirements": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-03",
+      "SEC-04"
+    ],
+    "passed": [
+      "SEC-04"
+    ],
+    "violated": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-03"
+    ]
+  },
+  {
+    "id": "G008",
+    "request": {
+      "operation": "update",
+      "role": "buyer",
+      "authenticated": false,
+      "same_tenant": false,
+      "owner_match": false,
+      "state": "draft"
+    },
+    "expected": false,
+    "requirements": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-03",
+      "SEC-04"
+    ],
+    "passed": [],
+    "violated": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-03",
+      "SEC-04"
+    ]
+  },
+  {
+    "id": "G009",
+    "request": {
+      "operation": "update",
+      "role": "seller",
+      "authenticated": true,
+      "same_tenant": true,
+      "owner_match": true,
+      "state": "draft"
+    },
+    "expected": true,
+    "requirements": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-03",
+      "SEC-04"
+    ],
+    "passed": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-03",
+      "SEC-04"
+    ],
+    "violated": []
+  },
+  {
+    "id": "G010",
+    "request": {
+      "operation": "update",
+      "role": "seller",
+      "authenticated": true,
+      "same_tenant": true,
+      "owner_match": false,
+      "state": "draft"
+    },
+    "expected": false,
+    "requirements": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-03",
+      "SEC-04"
+    ],
+    "passed": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-03"
+    ],
+    "violated": [
+      "SEC-04"
+    ]
+  },
+  {
+    "id": "G011",
+    "request": {
+      "operation": "update",
+      "role": "seller",
+      "authenticated": true,
+      "same_tenant": false,
+      "owner_match": true,
+      "state": "draft"
+    },
+    "expected": false,
+    "requirements": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-03",
+      "SEC-04"
+    ],
+    "passed": [
+      "SEC-01",
+      "SEC-03",
+      "SEC-04"
+    ],
+    "violated": [
+      "SEC-02"
+    ]
+  },
+  {
+    "id": "G012",
+    "request": {
+      "operation": "update",
+      "role": "seller",
+      "authenticated": true,
+      "same_tenant": false,
+      "owner_match": false,
+      "state": "draft"
+    },
+    "expected": false,
+    "requirements": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-03",
+      "SEC-04"
+    ],
+    "passed": [
+      "SEC-01",
+      "SEC-03"
+    ],
+    "violated": [
+      "SEC-02",
+      "SEC-04"
+    ]
+  },
+  {
+    "id": "G013",
+    "request": {
+      "operation": "update",
+      "role": "seller",
+      "authenticated": false,
+      "same_tenant": true,
+      "owner_match": true,
+      "state": "draft"
+    },
+    "expected": false,
+    "requirements": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-03",
+      "SEC-04"
+    ],
+    "passed": [
+      "SEC-02",
+      "SEC-03",
+      "SEC-04"
+    ],
+    "violated": [
+      "SEC-01"
+    ]
+  },
+  {
+    "id": "G014",
+    "request": {
+      "operation": "update",
+      "role": "seller",
+      "authenticated": false,
+      "same_tenant": true,
+      "owner_match": false,
+      "state": "draft"
+    },
+    "expected": false,
+    "requirements": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-03",
+      "SEC-04"
+    ],
+    "passed": [
+      "SEC-02",
+      "SEC-03"
+    ],
+    "violated": [
+      "SEC-01",
+      "SEC-04"
+    ]
+  },
+  {
+    "id": "G015",
+    "request": {
+      "operation": "update",
+      "role": "seller",
+      "authenticated": false,
+      "same_tenant": false,
+      "owner_match": true,
+      "state": "draft"
+    },
+    "expected": false,
+    "requirements": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-03",
+      "SEC-04"
+    ],
+    "passed": [
+      "SEC-03",
+      "SEC-04"
+    ],
+    "violated": [
+      "SEC-01",
+      "SEC-02"
+    ]
+  },
+  {
+    "id": "G016",
+    "request": {
+      "operation": "update",
+      "role": "seller",
+      "authenticated": false,
+      "same_tenant": false,
+      "owner_match": false,
+      "state": "draft"
+    },
+    "expected": false,
+    "requirements": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-03",
+      "SEC-04"
+    ],
+    "passed": [
+      "SEC-03"
+    ],
+    "violated": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-04"
+    ]
+  },
+  {
+    "id": "G017",
+    "request": {
+      "operation": "update",
+      "role": "admin",
+      "authenticated": true,
+      "same_tenant": true,
+      "owner_match": true,
+      "state": "draft"
+    },
+    "expected": true,
+    "requirements": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-03",
+      "SEC-04"
+    ],
+    "passed": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-03",
+      "SEC-04"
+    ],
+    "violated": []
+  },
+  {
+    "id": "G018",
+    "request": {
+      "operation": "update",
+      "role": "admin",
+      "authenticated": true,
+      "same_tenant": true,
+      "owner_match": false,
+      "state": "draft"
+    },
+    "expected": true,
+    "requirements": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-03",
+      "SEC-04"
+    ],
+    "passed": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-03",
+      "SEC-04"
+    ],
+    "violated": []
+  },
+  {
+    "id": "G019",
+    "request": {
+      "operation": "update",
+      "role": "admin",
+      "authenticated": true,
+      "same_tenant": false,
+      "owner_match": true,
+      "state": "draft"
+    },
+    "expected": false,
+    "requirements": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-03",
+      "SEC-04"
+    ],
+    "passed": [
+      "SEC-01",
+      "SEC-03",
+      "SEC-04"
+    ],
+    "violated": [
+      "SEC-02"
+    ]
+  },
+  {
+    "id": "G020",
+    "request": {
+      "operation": "update",
+      "role": "admin",
+      "authenticated": true,
+      "same_tenant": false,
+      "owner_match": false,
+      "state": "draft"
+    },
+    "expected": false,
+    "requirements": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-03",
+      "SEC-04"
+    ],
+    "passed": [
+      "SEC-01",
+      "SEC-03",
+      "SEC-04"
+    ],
+    "violated": [
+      "SEC-02"
+    ]
+  },
+  {
+    "id": "G021",
+    "request": {
+      "operation": "update",
+      "role": "admin",
+      "authenticated": false,
+      "same_tenant": true,
+      "owner_match": true,
+      "state": "draft"
+    },
+    "expected": false,
+    "requirements": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-03",
+      "SEC-04"
+    ],
+    "passed": [
+      "SEC-02",
+      "SEC-03",
+      "SEC-04"
+    ],
+    "violated": [
+      "SEC-01"
+    ]
+  },
+  {
+    "id": "G022",
+    "request": {
+      "operation": "update",
+      "role": "admin",
+      "authenticated": false,
+      "same_tenant": true,
+      "owner_match": false,
+      "state": "draft"
+    },
+    "expected": false,
+    "requirements": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-03",
+      "SEC-04"
+    ],
+    "passed": [
+      "SEC-02",
+      "SEC-03",
+      "SEC-04"
+    ],
+    "violated": [
+      "SEC-01"
+    ]
+  },
+  {
+    "id": "G023",
+    "request": {
+      "operation": "update",
+      "role": "admin",
+      "authenticated": false,
+      "same_tenant": false,
+      "owner_match": true,
+      "state": "draft"
+    },
+    "expected": false,
+    "requirements": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-03",
+      "SEC-04"
+    ],
+    "passed": [
+      "SEC-03",
+      "SEC-04"
+    ],
+    "violated": [
+      "SEC-01",
+      "SEC-02"
+    ]
+  },
+  {
+    "id": "G024",
+    "request": {
+      "operation": "update",
+      "role": "admin",
+      "authenticated": false,
+      "same_tenant": false,
+      "owner_match": false,
+      "state": "draft"
+    },
+    "expected": false,
+    "requirements": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-03",
+      "SEC-04"
+    ],
+    "passed": [
+      "SEC-03",
+      "SEC-04"
+    ],
+    "violated": [
+      "SEC-01",
+      "SEC-02"
+    ]
+  },
+  {
+    "id": "G025",
+    "request": {
+      "operation": "reserve",
+      "role": "buyer",
+      "authenticated": true,
+      "same_tenant": true,
+      "owner_match": true,
+      "state": "active"
+    },
+    "expected": false,
+    "requirements": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-05",
+      "SEC-06",
+      "SEC-07"
+    ],
+    "passed": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-05",
+      "SEC-06"
+    ],
+    "violated": [
+      "SEC-07"
+    ]
+  },
+  {
+    "id": "G026",
+    "request": {
+      "operation": "reserve",
+      "role": "buyer",
+      "authenticated": true,
+      "same_tenant": true,
+      "owner_match": true,
+      "state": "archived"
+    },
+    "expected": false,
+    "requirements": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-05",
+      "SEC-06",
+      "SEC-07"
+    ],
+    "passed": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-05"
+    ],
+    "violated": [
+      "SEC-06",
+      "SEC-07"
+    ]
+  },
+  {
+    "id": "G027",
+    "request": {
+      "operation": "reserve",
+      "role": "buyer",
+      "authenticated": true,
+      "same_tenant": true,
+      "owner_match": false,
+      "state": "active"
+    },
+    "expected": true,
+    "requirements": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-05",
+      "SEC-06",
+      "SEC-07"
+    ],
+    "passed": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-05",
+      "SEC-06",
+      "SEC-07"
+    ],
+    "violated": []
+  },
+  {
+    "id": "G028",
+    "request": {
+      "operation": "reserve",
+      "role": "buyer",
+      "authenticated": true,
+      "same_tenant": true,
+      "owner_match": false,
+      "state": "archived"
+    },
+    "expected": false,
+    "requirements": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-05",
+      "SEC-06",
+      "SEC-07"
+    ],
+    "passed": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-05",
+      "SEC-07"
+    ],
+    "violated": [
+      "SEC-06"
+    ]
+  },
+  {
+    "id": "G029",
+    "request": {
+      "operation": "reserve",
+      "role": "buyer",
+      "authenticated": true,
+      "same_tenant": false,
+      "owner_match": true,
+      "state": "active"
+    },
+    "expected": false,
+    "requirements": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-05",
+      "SEC-06",
+      "SEC-07"
+    ],
+    "passed": [
+      "SEC-01",
+      "SEC-05",
+      "SEC-06"
+    ],
+    "violated": [
+      "SEC-02",
+      "SEC-07"
+    ]
+  },
+  {
+    "id": "G030",
+    "request": {
+      "operation": "reserve",
+      "role": "buyer",
+      "authenticated": true,
+      "same_tenant": false,
+      "owner_match": true,
+      "state": "archived"
+    },
+    "expected": false,
+    "requirements": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-05",
+      "SEC-06",
+      "SEC-07"
+    ],
+    "passed": [
+      "SEC-01",
+      "SEC-05"
+    ],
+    "violated": [
+      "SEC-02",
+      "SEC-06",
+      "SEC-07"
+    ]
+  },
+  {
+    "id": "G031",
+    "request": {
+      "operation": "reserve",
+      "role": "buyer",
+      "authenticated": true,
+      "same_tenant": false,
+      "owner_match": false,
+      "state": "active"
+    },
+    "expected": false,
+    "requirements": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-05",
+      "SEC-06",
+      "SEC-07"
+    ],
+    "passed": [
+      "SEC-01",
+      "SEC-05",
+      "SEC-06",
+      "SEC-07"
+    ],
+    "violated": [
+      "SEC-02"
+    ]
+  },
+  {
+    "id": "G032",
+    "request": {
+      "operation": "reserve",
+      "role": "buyer",
+      "authenticated": true,
+      "same_tenant": false,
+      "owner_match": false,
+      "state": "archived"
+    },
+    "expected": false,
+    "requirements": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-05",
+      "SEC-06",
+      "SEC-07"
+    ],
+    "passed": [
+      "SEC-01",
+      "SEC-05",
+      "SEC-07"
+    ],
+    "violated": [
+      "SEC-02",
+      "SEC-06"
+    ]
+  },
+  {
+    "id": "G033",
+    "request": {
+      "operation": "reserve",
+      "role": "buyer",
+      "authenticated": false,
+      "same_tenant": true,
+      "owner_match": true,
+      "state": "active"
+    },
+    "expected": false,
+    "requirements": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-05",
+      "SEC-06",
+      "SEC-07"
+    ],
+    "passed": [
+      "SEC-02",
+      "SEC-05",
+      "SEC-06"
+    ],
+    "violated": [
+      "SEC-01",
+      "SEC-07"
+    ]
+  },
+  {
+    "id": "G034",
+    "request": {
+      "operation": "reserve",
+      "role": "buyer",
+      "authenticated": false,
+      "same_tenant": true,
+      "owner_match": true,
+      "state": "archived"
+    },
+    "expected": false,
+    "requirements": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-05",
+      "SEC-06",
+      "SEC-07"
+    ],
+    "passed": [
+      "SEC-02",
+      "SEC-05"
+    ],
+    "violated": [
+      "SEC-01",
+      "SEC-06",
+      "SEC-07"
+    ]
+  },
+  {
+    "id": "G035",
+    "request": {
+      "operation": "reserve",
+      "role": "buyer",
+      "authenticated": false,
+      "same_tenant": true,
+      "owner_match": false,
+      "state": "active"
+    },
+    "expected": false,
+    "requirements": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-05",
+      "SEC-06",
+      "SEC-07"
+    ],
+    "passed": [
+      "SEC-02",
+      "SEC-05",
+      "SEC-06",
+      "SEC-07"
+    ],
+    "violated": [
+      "SEC-01"
+    ]
+  },
+  {
+    "id": "G036",
+    "request": {
+      "operation": "reserve",
+      "role": "buyer",
+      "authenticated": false,
+      "same_tenant": true,
+      "owner_match": false,
+      "state": "archived"
+    },
+    "expected": false,
+    "requirements": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-05",
+      "SEC-06",
+      "SEC-07"
+    ],
+    "passed": [
+      "SEC-02",
+      "SEC-05",
+      "SEC-07"
+    ],
+    "violated": [
+      "SEC-01",
+      "SEC-06"
+    ]
+  },
+  {
+    "id": "G037",
+    "request": {
+      "operation": "reserve",
+      "role": "buyer",
+      "authenticated": false,
+      "same_tenant": false,
+      "owner_match": true,
+      "state": "active"
+    },
+    "expected": false,
+    "requirements": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-05",
+      "SEC-06",
+      "SEC-07"
+    ],
+    "passed": [
+      "SEC-05",
+      "SEC-06"
+    ],
+    "violated": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-07"
+    ]
+  },
+  {
+    "id": "G038",
+    "request": {
+      "operation": "reserve",
+      "role": "buyer",
+      "authenticated": false,
+      "same_tenant": false,
+      "owner_match": true,
+      "state": "archived"
+    },
+    "expected": false,
+    "requirements": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-05",
+      "SEC-06",
+      "SEC-07"
+    ],
+    "passed": [
+      "SEC-05"
+    ],
+    "violated": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-06",
+      "SEC-07"
+    ]
+  },
+  {
+    "id": "G039",
+    "request": {
+      "operation": "reserve",
+      "role": "buyer",
+      "authenticated": false,
+      "same_tenant": false,
+      "owner_match": false,
+      "state": "active"
+    },
+    "expected": false,
+    "requirements": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-05",
+      "SEC-06",
+      "SEC-07"
+    ],
+    "passed": [
+      "SEC-05",
+      "SEC-06",
+      "SEC-07"
+    ],
+    "violated": [
+      "SEC-01",
+      "SEC-02"
+    ]
+  },
+  {
+    "id": "G040",
+    "request": {
+      "operation": "reserve",
+      "role": "buyer",
+      "authenticated": false,
+      "same_tenant": false,
+      "owner_match": false,
+      "state": "archived"
+    },
+    "expected": false,
+    "requirements": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-05",
+      "SEC-06",
+      "SEC-07"
+    ],
+    "passed": [
+      "SEC-05",
+      "SEC-07"
+    ],
+    "violated": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-06"
+    ]
+  },
+  {
+    "id": "G041",
+    "request": {
+      "operation": "reserve",
+      "role": "seller",
+      "authenticated": true,
+      "same_tenant": true,
+      "owner_match": true,
+      "state": "active"
+    },
+    "expected": false,
+    "requirements": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-05",
+      "SEC-06",
+      "SEC-07"
+    ],
+    "passed": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-06"
+    ],
+    "violated": [
+      "SEC-05",
+      "SEC-07"
+    ]
+  },
+  {
+    "id": "G042",
+    "request": {
+      "operation": "reserve",
+      "role": "seller",
+      "authenticated": true,
+      "same_tenant": true,
+      "owner_match": true,
+      "state": "archived"
+    },
+    "expected": false,
+    "requirements": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-05",
+      "SEC-06",
+      "SEC-07"
+    ],
+    "passed": [
+      "SEC-01",
+      "SEC-02"
+    ],
+    "violated": [
+      "SEC-05",
+      "SEC-06",
+      "SEC-07"
+    ]
+  },
+  {
+    "id": "G043",
+    "request": {
+      "operation": "reserve",
+      "role": "seller",
+      "authenticated": true,
+      "same_tenant": true,
+      "owner_match": false,
+      "state": "active"
+    },
+    "expected": false,
+    "requirements": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-05",
+      "SEC-06",
+      "SEC-07"
+    ],
+    "passed": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-06",
+      "SEC-07"
+    ],
+    "violated": [
+      "SEC-05"
+    ]
+  },
+  {
+    "id": "G044",
+    "request": {
+      "operation": "reserve",
+      "role": "seller",
+      "authenticated": true,
+      "same_tenant": true,
+      "owner_match": false,
+      "state": "archived"
+    },
+    "expected": false,
+    "requirements": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-05",
+      "SEC-06",
+      "SEC-07"
+    ],
+    "passed": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-07"
+    ],
+    "violated": [
+      "SEC-05",
+      "SEC-06"
+    ]
+  },
+  {
+    "id": "G045",
+    "request": {
+      "operation": "reserve",
+      "role": "seller",
+      "authenticated": true,
+      "same_tenant": false,
+      "owner_match": true,
+      "state": "active"
+    },
+    "expected": false,
+    "requirements": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-05",
+      "SEC-06",
+      "SEC-07"
+    ],
+    "passed": [
+      "SEC-01",
+      "SEC-06"
+    ],
+    "violated": [
+      "SEC-02",
+      "SEC-05",
+      "SEC-07"
+    ]
+  },
+  {
+    "id": "G046",
+    "request": {
+      "operation": "reserve",
+      "role": "seller",
+      "authenticated": true,
+      "same_tenant": false,
+      "owner_match": true,
+      "state": "archived"
+    },
+    "expected": false,
+    "requirements": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-05",
+      "SEC-06",
+      "SEC-07"
+    ],
+    "passed": [
+      "SEC-01"
+    ],
+    "violated": [
+      "SEC-02",
+      "SEC-05",
+      "SEC-06",
+      "SEC-07"
+    ]
+  },
+  {
+    "id": "G047",
+    "request": {
+      "operation": "reserve",
+      "role": "seller",
+      "authenticated": true,
+      "same_tenant": false,
+      "owner_match": false,
+      "state": "active"
+    },
+    "expected": false,
+    "requirements": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-05",
+      "SEC-06",
+      "SEC-07"
+    ],
+    "passed": [
+      "SEC-01",
+      "SEC-06",
+      "SEC-07"
+    ],
+    "violated": [
+      "SEC-02",
+      "SEC-05"
+    ]
+  },
+  {
+    "id": "G048",
+    "request": {
+      "operation": "reserve",
+      "role": "seller",
+      "authenticated": true,
+      "same_tenant": false,
+      "owner_match": false,
+      "state": "archived"
+    },
+    "expected": false,
+    "requirements": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-05",
+      "SEC-06",
+      "SEC-07"
+    ],
+    "passed": [
+      "SEC-01",
+      "SEC-07"
+    ],
+    "violated": [
+      "SEC-02",
+      "SEC-05",
+      "SEC-06"
+    ]
+  },
+  {
+    "id": "G049",
+    "request": {
+      "operation": "reserve",
+      "role": "seller",
+      "authenticated": false,
+      "same_tenant": true,
+      "owner_match": true,
+      "state": "active"
+    },
+    "expected": false,
+    "requirements": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-05",
+      "SEC-06",
+      "SEC-07"
+    ],
+    "passed": [
+      "SEC-02",
+      "SEC-06"
+    ],
+    "violated": [
+      "SEC-01",
+      "SEC-05",
+      "SEC-07"
+    ]
+  },
+  {
+    "id": "G050",
+    "request": {
+      "operation": "reserve",
+      "role": "seller",
+      "authenticated": false,
+      "same_tenant": true,
+      "owner_match": true,
+      "state": "archived"
+    },
+    "expected": false,
+    "requirements": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-05",
+      "SEC-06",
+      "SEC-07"
+    ],
+    "passed": [
+      "SEC-02"
+    ],
+    "violated": [
+      "SEC-01",
+      "SEC-05",
+      "SEC-06",
+      "SEC-07"
+    ]
+  },
+  {
+    "id": "G051",
+    "request": {
+      "operation": "reserve",
+      "role": "seller",
+      "authenticated": false,
+      "same_tenant": true,
+      "owner_match": false,
+      "state": "active"
+    },
+    "expected": false,
+    "requirements": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-05",
+      "SEC-06",
+      "SEC-07"
+    ],
+    "passed": [
+      "SEC-02",
+      "SEC-06",
+      "SEC-07"
+    ],
+    "violated": [
+      "SEC-01",
+      "SEC-05"
+    ]
+  },
+  {
+    "id": "G052",
+    "request": {
+      "operation": "reserve",
+      "role": "seller",
+      "authenticated": false,
+      "same_tenant": true,
+      "owner_match": false,
+      "state": "archived"
+    },
+    "expected": false,
+    "requirements": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-05",
+      "SEC-06",
+      "SEC-07"
+    ],
+    "passed": [
+      "SEC-02",
+      "SEC-07"
+    ],
+    "violated": [
+      "SEC-01",
+      "SEC-05",
+      "SEC-06"
+    ]
+  },
+  {
+    "id": "G053",
+    "request": {
+      "operation": "reserve",
+      "role": "seller",
+      "authenticated": false,
+      "same_tenant": false,
+      "owner_match": true,
+      "state": "active"
+    },
+    "expected": false,
+    "requirements": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-05",
+      "SEC-06",
+      "SEC-07"
+    ],
+    "passed": [
+      "SEC-06"
+    ],
+    "violated": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-05",
+      "SEC-07"
+    ]
+  },
+  {
+    "id": "G054",
+    "request": {
+      "operation": "reserve",
+      "role": "seller",
+      "authenticated": false,
+      "same_tenant": false,
+      "owner_match": true,
+      "state": "archived"
+    },
+    "expected": false,
+    "requirements": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-05",
+      "SEC-06",
+      "SEC-07"
+    ],
+    "passed": [],
+    "violated": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-05",
+      "SEC-06",
+      "SEC-07"
+    ]
+  },
+  {
+    "id": "G055",
+    "request": {
+      "operation": "reserve",
+      "role": "seller",
+      "authenticated": false,
+      "same_tenant": false,
+      "owner_match": false,
+      "state": "active"
+    },
+    "expected": false,
+    "requirements": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-05",
+      "SEC-06",
+      "SEC-07"
+    ],
+    "passed": [
+      "SEC-06",
+      "SEC-07"
+    ],
+    "violated": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-05"
+    ]
+  },
+  {
+    "id": "G056",
+    "request": {
+      "operation": "reserve",
+      "role": "seller",
+      "authenticated": false,
+      "same_tenant": false,
+      "owner_match": false,
+      "state": "archived"
+    },
+    "expected": false,
+    "requirements": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-05",
+      "SEC-06",
+      "SEC-07"
+    ],
+    "passed": [
+      "SEC-07"
+    ],
+    "violated": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-05",
+      "SEC-06"
+    ]
+  },
+  {
+    "id": "G057",
+    "request": {
+      "operation": "reserve",
+      "role": "admin",
+      "authenticated": true,
+      "same_tenant": true,
+      "owner_match": true,
+      "state": "active"
+    },
+    "expected": false,
+    "requirements": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-05",
+      "SEC-06",
+      "SEC-07"
+    ],
+    "passed": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-06"
+    ],
+    "violated": [
+      "SEC-05",
+      "SEC-07"
+    ]
+  },
+  {
+    "id": "G058",
+    "request": {
+      "operation": "reserve",
+      "role": "admin",
+      "authenticated": true,
+      "same_tenant": true,
+      "owner_match": true,
+      "state": "archived"
+    },
+    "expected": false,
+    "requirements": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-05",
+      "SEC-06",
+      "SEC-07"
+    ],
+    "passed": [
+      "SEC-01",
+      "SEC-02"
+    ],
+    "violated": [
+      "SEC-05",
+      "SEC-06",
+      "SEC-07"
+    ]
+  },
+  {
+    "id": "G059",
+    "request": {
+      "operation": "reserve",
+      "role": "admin",
+      "authenticated": true,
+      "same_tenant": true,
+      "owner_match": false,
+      "state": "active"
+    },
+    "expected": false,
+    "requirements": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-05",
+      "SEC-06",
+      "SEC-07"
+    ],
+    "passed": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-06",
+      "SEC-07"
+    ],
+    "violated": [
+      "SEC-05"
+    ]
+  },
+  {
+    "id": "G060",
+    "request": {
+      "operation": "reserve",
+      "role": "admin",
+      "authenticated": true,
+      "same_tenant": true,
+      "owner_match": false,
+      "state": "archived"
+    },
+    "expected": false,
+    "requirements": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-05",
+      "SEC-06",
+      "SEC-07"
+    ],
+    "passed": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-07"
+    ],
+    "violated": [
+      "SEC-05",
+      "SEC-06"
+    ]
+  },
+  {
+    "id": "G061",
+    "request": {
+      "operation": "reserve",
+      "role": "admin",
+      "authenticated": true,
+      "same_tenant": false,
+      "owner_match": true,
+      "state": "active"
+    },
+    "expected": false,
+    "requirements": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-05",
+      "SEC-06",
+      "SEC-07"
+    ],
+    "passed": [
+      "SEC-01",
+      "SEC-06"
+    ],
+    "violated": [
+      "SEC-02",
+      "SEC-05",
+      "SEC-07"
+    ]
+  },
+  {
+    "id": "G062",
+    "request": {
+      "operation": "reserve",
+      "role": "admin",
+      "authenticated": true,
+      "same_tenant": false,
+      "owner_match": true,
+      "state": "archived"
+    },
+    "expected": false,
+    "requirements": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-05",
+      "SEC-06",
+      "SEC-07"
+    ],
+    "passed": [
+      "SEC-01"
+    ],
+    "violated": [
+      "SEC-02",
+      "SEC-05",
+      "SEC-06",
+      "SEC-07"
+    ]
+  },
+  {
+    "id": "G063",
+    "request": {
+      "operation": "reserve",
+      "role": "admin",
+      "authenticated": true,
+      "same_tenant": false,
+      "owner_match": false,
+      "state": "active"
+    },
+    "expected": false,
+    "requirements": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-05",
+      "SEC-06",
+      "SEC-07"
+    ],
+    "passed": [
+      "SEC-01",
+      "SEC-06",
+      "SEC-07"
+    ],
+    "violated": [
+      "SEC-02",
+      "SEC-05"
+    ]
+  },
+  {
+    "id": "G064",
+    "request": {
+      "operation": "reserve",
+      "role": "admin",
+      "authenticated": true,
+      "same_tenant": false,
+      "owner_match": false,
+      "state": "archived"
+    },
+    "expected": false,
+    "requirements": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-05",
+      "SEC-06",
+      "SEC-07"
+    ],
+    "passed": [
+      "SEC-01",
+      "SEC-07"
+    ],
+    "violated": [
+      "SEC-02",
+      "SEC-05",
+      "SEC-06"
+    ]
+  },
+  {
+    "id": "G065",
+    "request": {
+      "operation": "reserve",
+      "role": "admin",
+      "authenticated": false,
+      "same_tenant": true,
+      "owner_match": true,
+      "state": "active"
+    },
+    "expected": false,
+    "requirements": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-05",
+      "SEC-06",
+      "SEC-07"
+    ],
+    "passed": [
+      "SEC-02",
+      "SEC-06"
+    ],
+    "violated": [
+      "SEC-01",
+      "SEC-05",
+      "SEC-07"
+    ]
+  },
+  {
+    "id": "G066",
+    "request": {
+      "operation": "reserve",
+      "role": "admin",
+      "authenticated": false,
+      "same_tenant": true,
+      "owner_match": true,
+      "state": "archived"
+    },
+    "expected": false,
+    "requirements": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-05",
+      "SEC-06",
+      "SEC-07"
+    ],
+    "passed": [
+      "SEC-02"
+    ],
+    "violated": [
+      "SEC-01",
+      "SEC-05",
+      "SEC-06",
+      "SEC-07"
+    ]
+  },
+  {
+    "id": "G067",
+    "request": {
+      "operation": "reserve",
+      "role": "admin",
+      "authenticated": false,
+      "same_tenant": true,
+      "owner_match": false,
+      "state": "active"
+    },
+    "expected": false,
+    "requirements": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-05",
+      "SEC-06",
+      "SEC-07"
+    ],
+    "passed": [
+      "SEC-02",
+      "SEC-06",
+      "SEC-07"
+    ],
+    "violated": [
+      "SEC-01",
+      "SEC-05"
+    ]
+  },
+  {
+    "id": "G068",
+    "request": {
+      "operation": "reserve",
+      "role": "admin",
+      "authenticated": false,
+      "same_tenant": true,
+      "owner_match": false,
+      "state": "archived"
+    },
+    "expected": false,
+    "requirements": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-05",
+      "SEC-06",
+      "SEC-07"
+    ],
+    "passed": [
+      "SEC-02",
+      "SEC-07"
+    ],
+    "violated": [
+      "SEC-01",
+      "SEC-05",
+      "SEC-06"
+    ]
+  },
+  {
+    "id": "G069",
+    "request": {
+      "operation": "reserve",
+      "role": "admin",
+      "authenticated": false,
+      "same_tenant": false,
+      "owner_match": true,
+      "state": "active"
+    },
+    "expected": false,
+    "requirements": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-05",
+      "SEC-06",
+      "SEC-07"
+    ],
+    "passed": [
+      "SEC-06"
+    ],
+    "violated": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-05",
+      "SEC-07"
+    ]
+  },
+  {
+    "id": "G070",
+    "request": {
+      "operation": "reserve",
+      "role": "admin",
+      "authenticated": false,
+      "same_tenant": false,
+      "owner_match": true,
+      "state": "archived"
+    },
+    "expected": false,
+    "requirements": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-05",
+      "SEC-06",
+      "SEC-07"
+    ],
+    "passed": [],
+    "violated": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-05",
+      "SEC-06",
+      "SEC-07"
+    ]
+  },
+  {
+    "id": "G071",
+    "request": {
+      "operation": "reserve",
+      "role": "admin",
+      "authenticated": false,
+      "same_tenant": false,
+      "owner_match": false,
+      "state": "active"
+    },
+    "expected": false,
+    "requirements": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-05",
+      "SEC-06",
+      "SEC-07"
+    ],
+    "passed": [
+      "SEC-06",
+      "SEC-07"
+    ],
+    "violated": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-05"
+    ]
+  },
+  {
+    "id": "G072",
+    "request": {
+      "operation": "reserve",
+      "role": "admin",
+      "authenticated": false,
+      "same_tenant": false,
+      "owner_match": false,
+      "state": "archived"
+    },
+    "expected": false,
+    "requirements": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-05",
+      "SEC-06",
+      "SEC-07"
+    ],
+    "passed": [
+      "SEC-07"
+    ],
+    "violated": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-05",
+      "SEC-06"
+    ]
+  },
+  {
+    "id": "G073",
+    "request": {
+      "operation": "cancel",
+      "role": "buyer",
+      "authenticated": true,
+      "same_tenant": true,
+      "owner_match": true,
+      "state": "pending"
+    },
+    "expected": true,
+    "requirements": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-08",
+      "SEC-09"
+    ],
+    "passed": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-08",
+      "SEC-09"
+    ],
+    "violated": []
+  },
+  {
+    "id": "G074",
+    "request": {
+      "operation": "cancel",
+      "role": "buyer",
+      "authenticated": true,
+      "same_tenant": true,
+      "owner_match": true,
+      "state": "confirmed"
+    },
+    "expected": false,
+    "requirements": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-08",
+      "SEC-09"
+    ],
+    "passed": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-08"
+    ],
+    "violated": [
+      "SEC-09"
+    ]
+  },
+  {
+    "id": "G075",
+    "request": {
+      "operation": "cancel",
+      "role": "buyer",
+      "authenticated": true,
+      "same_tenant": true,
+      "owner_match": false,
+      "state": "pending"
+    },
+    "expected": false,
+    "requirements": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-08",
+      "SEC-09"
+    ],
+    "passed": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-09"
+    ],
+    "violated": [
+      "SEC-08"
+    ]
+  },
+  {
+    "id": "G076",
+    "request": {
+      "operation": "cancel",
+      "role": "buyer",
+      "authenticated": true,
+      "same_tenant": true,
+      "owner_match": false,
+      "state": "confirmed"
+    },
+    "expected": false,
+    "requirements": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-08",
+      "SEC-09"
+    ],
+    "passed": [
+      "SEC-01",
+      "SEC-02"
+    ],
+    "violated": [
+      "SEC-08",
+      "SEC-09"
+    ]
+  },
+  {
+    "id": "G077",
+    "request": {
+      "operation": "cancel",
+      "role": "buyer",
+      "authenticated": true,
+      "same_tenant": false,
+      "owner_match": true,
+      "state": "pending"
+    },
+    "expected": false,
+    "requirements": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-08",
+      "SEC-09"
+    ],
+    "passed": [
+      "SEC-01",
+      "SEC-08",
+      "SEC-09"
+    ],
+    "violated": [
+      "SEC-02"
+    ]
+  },
+  {
+    "id": "G078",
+    "request": {
+      "operation": "cancel",
+      "role": "buyer",
+      "authenticated": true,
+      "same_tenant": false,
+      "owner_match": true,
+      "state": "confirmed"
+    },
+    "expected": false,
+    "requirements": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-08",
+      "SEC-09"
+    ],
+    "passed": [
+      "SEC-01",
+      "SEC-08"
+    ],
+    "violated": [
+      "SEC-02",
+      "SEC-09"
+    ]
+  },
+  {
+    "id": "G079",
+    "request": {
+      "operation": "cancel",
+      "role": "buyer",
+      "authenticated": true,
+      "same_tenant": false,
+      "owner_match": false,
+      "state": "pending"
+    },
+    "expected": false,
+    "requirements": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-08",
+      "SEC-09"
+    ],
+    "passed": [
+      "SEC-01",
+      "SEC-09"
+    ],
+    "violated": [
+      "SEC-02",
+      "SEC-08"
+    ]
+  },
+  {
+    "id": "G080",
+    "request": {
+      "operation": "cancel",
+      "role": "buyer",
+      "authenticated": true,
+      "same_tenant": false,
+      "owner_match": false,
+      "state": "confirmed"
+    },
+    "expected": false,
+    "requirements": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-08",
+      "SEC-09"
+    ],
+    "passed": [
+      "SEC-01"
+    ],
+    "violated": [
+      "SEC-02",
+      "SEC-08",
+      "SEC-09"
+    ]
+  },
+  {
+    "id": "G081",
+    "request": {
+      "operation": "cancel",
+      "role": "buyer",
+      "authenticated": false,
+      "same_tenant": true,
+      "owner_match": true,
+      "state": "pending"
+    },
+    "expected": false,
+    "requirements": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-08",
+      "SEC-09"
+    ],
+    "passed": [
+      "SEC-02",
+      "SEC-08",
+      "SEC-09"
+    ],
+    "violated": [
+      "SEC-01"
+    ]
+  },
+  {
+    "id": "G082",
+    "request": {
+      "operation": "cancel",
+      "role": "buyer",
+      "authenticated": false,
+      "same_tenant": true,
+      "owner_match": true,
+      "state": "confirmed"
+    },
+    "expected": false,
+    "requirements": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-08",
+      "SEC-09"
+    ],
+    "passed": [
+      "SEC-02",
+      "SEC-08"
+    ],
+    "violated": [
+      "SEC-01",
+      "SEC-09"
+    ]
+  },
+  {
+    "id": "G083",
+    "request": {
+      "operation": "cancel",
+      "role": "buyer",
+      "authenticated": false,
+      "same_tenant": true,
+      "owner_match": false,
+      "state": "pending"
+    },
+    "expected": false,
+    "requirements": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-08",
+      "SEC-09"
+    ],
+    "passed": [
+      "SEC-02",
+      "SEC-09"
+    ],
+    "violated": [
+      "SEC-01",
+      "SEC-08"
+    ]
+  },
+  {
+    "id": "G084",
+    "request": {
+      "operation": "cancel",
+      "role": "buyer",
+      "authenticated": false,
+      "same_tenant": true,
+      "owner_match": false,
+      "state": "confirmed"
+    },
+    "expected": false,
+    "requirements": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-08",
+      "SEC-09"
+    ],
+    "passed": [
+      "SEC-02"
+    ],
+    "violated": [
+      "SEC-01",
+      "SEC-08",
+      "SEC-09"
+    ]
+  },
+  {
+    "id": "G085",
+    "request": {
+      "operation": "cancel",
+      "role": "buyer",
+      "authenticated": false,
+      "same_tenant": false,
+      "owner_match": true,
+      "state": "pending"
+    },
+    "expected": false,
+    "requirements": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-08",
+      "SEC-09"
+    ],
+    "passed": [
+      "SEC-08",
+      "SEC-09"
+    ],
+    "violated": [
+      "SEC-01",
+      "SEC-02"
+    ]
+  },
+  {
+    "id": "G086",
+    "request": {
+      "operation": "cancel",
+      "role": "buyer",
+      "authenticated": false,
+      "same_tenant": false,
+      "owner_match": true,
+      "state": "confirmed"
+    },
+    "expected": false,
+    "requirements": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-08",
+      "SEC-09"
+    ],
+    "passed": [
+      "SEC-08"
+    ],
+    "violated": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-09"
+    ]
+  },
+  {
+    "id": "G087",
+    "request": {
+      "operation": "cancel",
+      "role": "buyer",
+      "authenticated": false,
+      "same_tenant": false,
+      "owner_match": false,
+      "state": "pending"
+    },
+    "expected": false,
+    "requirements": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-08",
+      "SEC-09"
+    ],
+    "passed": [
+      "SEC-09"
+    ],
+    "violated": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-08"
+    ]
+  },
+  {
+    "id": "G088",
+    "request": {
+      "operation": "cancel",
+      "role": "buyer",
+      "authenticated": false,
+      "same_tenant": false,
+      "owner_match": false,
+      "state": "confirmed"
+    },
+    "expected": false,
+    "requirements": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-08",
+      "SEC-09"
+    ],
+    "passed": [],
+    "violated": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-08",
+      "SEC-09"
+    ]
+  },
+  {
+    "id": "G089",
+    "request": {
+      "operation": "cancel",
+      "role": "seller",
+      "authenticated": true,
+      "same_tenant": true,
+      "owner_match": true,
+      "state": "pending"
+    },
+    "expected": false,
+    "requirements": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-08",
+      "SEC-09"
+    ],
+    "passed": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-09"
+    ],
+    "violated": [
+      "SEC-08"
+    ]
+  },
+  {
+    "id": "G090",
+    "request": {
+      "operation": "cancel",
+      "role": "seller",
+      "authenticated": true,
+      "same_tenant": true,
+      "owner_match": true,
+      "state": "confirmed"
+    },
+    "expected": false,
+    "requirements": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-08",
+      "SEC-09"
+    ],
+    "passed": [
+      "SEC-01",
+      "SEC-02"
+    ],
+    "violated": [
+      "SEC-08",
+      "SEC-09"
+    ]
+  },
+  {
+    "id": "G091",
+    "request": {
+      "operation": "cancel",
+      "role": "seller",
+      "authenticated": true,
+      "same_tenant": true,
+      "owner_match": false,
+      "state": "pending"
+    },
+    "expected": false,
+    "requirements": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-08",
+      "SEC-09"
+    ],
+    "passed": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-09"
+    ],
+    "violated": [
+      "SEC-08"
+    ]
+  },
+  {
+    "id": "G092",
+    "request": {
+      "operation": "cancel",
+      "role": "seller",
+      "authenticated": true,
+      "same_tenant": true,
+      "owner_match": false,
+      "state": "confirmed"
+    },
+    "expected": false,
+    "requirements": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-08",
+      "SEC-09"
+    ],
+    "passed": [
+      "SEC-01",
+      "SEC-02"
+    ],
+    "violated": [
+      "SEC-08",
+      "SEC-09"
+    ]
+  },
+  {
+    "id": "G093",
+    "request": {
+      "operation": "cancel",
+      "role": "seller",
+      "authenticated": true,
+      "same_tenant": false,
+      "owner_match": true,
+      "state": "pending"
+    },
+    "expected": false,
+    "requirements": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-08",
+      "SEC-09"
+    ],
+    "passed": [
+      "SEC-01",
+      "SEC-09"
+    ],
+    "violated": [
+      "SEC-02",
+      "SEC-08"
+    ]
+  },
+  {
+    "id": "G094",
+    "request": {
+      "operation": "cancel",
+      "role": "seller",
+      "authenticated": true,
+      "same_tenant": false,
+      "owner_match": true,
+      "state": "confirmed"
+    },
+    "expected": false,
+    "requirements": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-08",
+      "SEC-09"
+    ],
+    "passed": [
+      "SEC-01"
+    ],
+    "violated": [
+      "SEC-02",
+      "SEC-08",
+      "SEC-09"
+    ]
+  },
+  {
+    "id": "G095",
+    "request": {
+      "operation": "cancel",
+      "role": "seller",
+      "authenticated": true,
+      "same_tenant": false,
+      "owner_match": false,
+      "state": "pending"
+    },
+    "expected": false,
+    "requirements": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-08",
+      "SEC-09"
+    ],
+    "passed": [
+      "SEC-01",
+      "SEC-09"
+    ],
+    "violated": [
+      "SEC-02",
+      "SEC-08"
+    ]
+  },
+  {
+    "id": "G096",
+    "request": {
+      "operation": "cancel",
+      "role": "seller",
+      "authenticated": true,
+      "same_tenant": false,
+      "owner_match": false,
+      "state": "confirmed"
+    },
+    "expected": false,
+    "requirements": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-08",
+      "SEC-09"
+    ],
+    "passed": [
+      "SEC-01"
+    ],
+    "violated": [
+      "SEC-02",
+      "SEC-08",
+      "SEC-09"
+    ]
+  },
+  {
+    "id": "G097",
+    "request": {
+      "operation": "cancel",
+      "role": "seller",
+      "authenticated": false,
+      "same_tenant": true,
+      "owner_match": true,
+      "state": "pending"
+    },
+    "expected": false,
+    "requirements": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-08",
+      "SEC-09"
+    ],
+    "passed": [
+      "SEC-02",
+      "SEC-09"
+    ],
+    "violated": [
+      "SEC-01",
+      "SEC-08"
+    ]
+  },
+  {
+    "id": "G098",
+    "request": {
+      "operation": "cancel",
+      "role": "seller",
+      "authenticated": false,
+      "same_tenant": true,
+      "owner_match": true,
+      "state": "confirmed"
+    },
+    "expected": false,
+    "requirements": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-08",
+      "SEC-09"
+    ],
+    "passed": [
+      "SEC-02"
+    ],
+    "violated": [
+      "SEC-01",
+      "SEC-08",
+      "SEC-09"
+    ]
+  },
+  {
+    "id": "G099",
+    "request": {
+      "operation": "cancel",
+      "role": "seller",
+      "authenticated": false,
+      "same_tenant": true,
+      "owner_match": false,
+      "state": "pending"
+    },
+    "expected": false,
+    "requirements": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-08",
+      "SEC-09"
+    ],
+    "passed": [
+      "SEC-02",
+      "SEC-09"
+    ],
+    "violated": [
+      "SEC-01",
+      "SEC-08"
+    ]
+  },
+  {
+    "id": "G100",
+    "request": {
+      "operation": "cancel",
+      "role": "seller",
+      "authenticated": false,
+      "same_tenant": true,
+      "owner_match": false,
+      "state": "confirmed"
+    },
+    "expected": false,
+    "requirements": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-08",
+      "SEC-09"
+    ],
+    "passed": [
+      "SEC-02"
+    ],
+    "violated": [
+      "SEC-01",
+      "SEC-08",
+      "SEC-09"
+    ]
+  },
+  {
+    "id": "G101",
+    "request": {
+      "operation": "cancel",
+      "role": "seller",
+      "authenticated": false,
+      "same_tenant": false,
+      "owner_match": true,
+      "state": "pending"
+    },
+    "expected": false,
+    "requirements": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-08",
+      "SEC-09"
+    ],
+    "passed": [
+      "SEC-09"
+    ],
+    "violated": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-08"
+    ]
+  },
+  {
+    "id": "G102",
+    "request": {
+      "operation": "cancel",
+      "role": "seller",
+      "authenticated": false,
+      "same_tenant": false,
+      "owner_match": true,
+      "state": "confirmed"
+    },
+    "expected": false,
+    "requirements": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-08",
+      "SEC-09"
+    ],
+    "passed": [],
+    "violated": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-08",
+      "SEC-09"
+    ]
+  },
+  {
+    "id": "G103",
+    "request": {
+      "operation": "cancel",
+      "role": "seller",
+      "authenticated": false,
+      "same_tenant": false,
+      "owner_match": false,
+      "state": "pending"
+    },
+    "expected": false,
+    "requirements": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-08",
+      "SEC-09"
+    ],
+    "passed": [
+      "SEC-09"
+    ],
+    "violated": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-08"
+    ]
+  },
+  {
+    "id": "G104",
+    "request": {
+      "operation": "cancel",
+      "role": "seller",
+      "authenticated": false,
+      "same_tenant": false,
+      "owner_match": false,
+      "state": "confirmed"
+    },
+    "expected": false,
+    "requirements": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-08",
+      "SEC-09"
+    ],
+    "passed": [],
+    "violated": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-08",
+      "SEC-09"
+    ]
+  },
+  {
+    "id": "G105",
+    "request": {
+      "operation": "cancel",
+      "role": "admin",
+      "authenticated": true,
+      "same_tenant": true,
+      "owner_match": true,
+      "state": "pending"
+    },
+    "expected": true,
+    "requirements": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-08",
+      "SEC-09"
+    ],
+    "passed": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-08",
+      "SEC-09"
+    ],
+    "violated": []
+  },
+  {
+    "id": "G106",
+    "request": {
+      "operation": "cancel",
+      "role": "admin",
+      "authenticated": true,
+      "same_tenant": true,
+      "owner_match": true,
+      "state": "confirmed"
+    },
+    "expected": false,
+    "requirements": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-08",
+      "SEC-09"
+    ],
+    "passed": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-08"
+    ],
+    "violated": [
+      "SEC-09"
+    ]
+  },
+  {
+    "id": "G107",
+    "request": {
+      "operation": "cancel",
+      "role": "admin",
+      "authenticated": true,
+      "same_tenant": true,
+      "owner_match": false,
+      "state": "pending"
+    },
+    "expected": true,
+    "requirements": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-08",
+      "SEC-09"
+    ],
+    "passed": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-08",
+      "SEC-09"
+    ],
+    "violated": []
+  },
+  {
+    "id": "G108",
+    "request": {
+      "operation": "cancel",
+      "role": "admin",
+      "authenticated": true,
+      "same_tenant": true,
+      "owner_match": false,
+      "state": "confirmed"
+    },
+    "expected": false,
+    "requirements": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-08",
+      "SEC-09"
+    ],
+    "passed": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-08"
+    ],
+    "violated": [
+      "SEC-09"
+    ]
+  },
+  {
+    "id": "G109",
+    "request": {
+      "operation": "cancel",
+      "role": "admin",
+      "authenticated": true,
+      "same_tenant": false,
+      "owner_match": true,
+      "state": "pending"
+    },
+    "expected": false,
+    "requirements": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-08",
+      "SEC-09"
+    ],
+    "passed": [
+      "SEC-01",
+      "SEC-08",
+      "SEC-09"
+    ],
+    "violated": [
+      "SEC-02"
+    ]
+  },
+  {
+    "id": "G110",
+    "request": {
+      "operation": "cancel",
+      "role": "admin",
+      "authenticated": true,
+      "same_tenant": false,
+      "owner_match": true,
+      "state": "confirmed"
+    },
+    "expected": false,
+    "requirements": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-08",
+      "SEC-09"
+    ],
+    "passed": [
+      "SEC-01",
+      "SEC-08"
+    ],
+    "violated": [
+      "SEC-02",
+      "SEC-09"
+    ]
+  },
+  {
+    "id": "G111",
+    "request": {
+      "operation": "cancel",
+      "role": "admin",
+      "authenticated": true,
+      "same_tenant": false,
+      "owner_match": false,
+      "state": "pending"
+    },
+    "expected": false,
+    "requirements": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-08",
+      "SEC-09"
+    ],
+    "passed": [
+      "SEC-01",
+      "SEC-08",
+      "SEC-09"
+    ],
+    "violated": [
+      "SEC-02"
+    ]
+  },
+  {
+    "id": "G112",
+    "request": {
+      "operation": "cancel",
+      "role": "admin",
+      "authenticated": true,
+      "same_tenant": false,
+      "owner_match": false,
+      "state": "confirmed"
+    },
+    "expected": false,
+    "requirements": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-08",
+      "SEC-09"
+    ],
+    "passed": [
+      "SEC-01",
+      "SEC-08"
+    ],
+    "violated": [
+      "SEC-02",
+      "SEC-09"
+    ]
+  },
+  {
+    "id": "G113",
+    "request": {
+      "operation": "cancel",
+      "role": "admin",
+      "authenticated": false,
+      "same_tenant": true,
+      "owner_match": true,
+      "state": "pending"
+    },
+    "expected": false,
+    "requirements": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-08",
+      "SEC-09"
+    ],
+    "passed": [
+      "SEC-02",
+      "SEC-08",
+      "SEC-09"
+    ],
+    "violated": [
+      "SEC-01"
+    ]
+  },
+  {
+    "id": "G114",
+    "request": {
+      "operation": "cancel",
+      "role": "admin",
+      "authenticated": false,
+      "same_tenant": true,
+      "owner_match": true,
+      "state": "confirmed"
+    },
+    "expected": false,
+    "requirements": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-08",
+      "SEC-09"
+    ],
+    "passed": [
+      "SEC-02",
+      "SEC-08"
+    ],
+    "violated": [
+      "SEC-01",
+      "SEC-09"
+    ]
+  },
+  {
+    "id": "G115",
+    "request": {
+      "operation": "cancel",
+      "role": "admin",
+      "authenticated": false,
+      "same_tenant": true,
+      "owner_match": false,
+      "state": "pending"
+    },
+    "expected": false,
+    "requirements": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-08",
+      "SEC-09"
+    ],
+    "passed": [
+      "SEC-02",
+      "SEC-08",
+      "SEC-09"
+    ],
+    "violated": [
+      "SEC-01"
+    ]
+  },
+  {
+    "id": "G116",
+    "request": {
+      "operation": "cancel",
+      "role": "admin",
+      "authenticated": false,
+      "same_tenant": true,
+      "owner_match": false,
+      "state": "confirmed"
+    },
+    "expected": false,
+    "requirements": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-08",
+      "SEC-09"
+    ],
+    "passed": [
+      "SEC-02",
+      "SEC-08"
+    ],
+    "violated": [
+      "SEC-01",
+      "SEC-09"
+    ]
+  },
+  {
+    "id": "G117",
+    "request": {
+      "operation": "cancel",
+      "role": "admin",
+      "authenticated": false,
+      "same_tenant": false,
+      "owner_match": true,
+      "state": "pending"
+    },
+    "expected": false,
+    "requirements": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-08",
+      "SEC-09"
+    ],
+    "passed": [
+      "SEC-08",
+      "SEC-09"
+    ],
+    "violated": [
+      "SEC-01",
+      "SEC-02"
+    ]
+  },
+  {
+    "id": "G118",
+    "request": {
+      "operation": "cancel",
+      "role": "admin",
+      "authenticated": false,
+      "same_tenant": false,
+      "owner_match": true,
+      "state": "confirmed"
+    },
+    "expected": false,
+    "requirements": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-08",
+      "SEC-09"
+    ],
+    "passed": [
+      "SEC-08"
+    ],
+    "violated": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-09"
+    ]
+  },
+  {
+    "id": "G119",
+    "request": {
+      "operation": "cancel",
+      "role": "admin",
+      "authenticated": false,
+      "same_tenant": false,
+      "owner_match": false,
+      "state": "pending"
+    },
+    "expected": false,
+    "requirements": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-08",
+      "SEC-09"
+    ],
+    "passed": [
+      "SEC-08",
+      "SEC-09"
+    ],
+    "violated": [
+      "SEC-01",
+      "SEC-02"
+    ]
+  },
+  {
+    "id": "G120",
+    "request": {
+      "operation": "cancel",
+      "role": "admin",
+      "authenticated": false,
+      "same_tenant": false,
+      "owner_match": false,
+      "state": "confirmed"
+    },
+    "expected": false,
+    "requirements": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-08",
+      "SEC-09"
+    ],
+    "passed": [
+      "SEC-08"
+    ],
+    "violated": [
+      "SEC-01",
+      "SEC-02",
+      "SEC-09"
+    ]
+  }
+]
