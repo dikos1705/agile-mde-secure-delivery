@@ -81,6 +81,16 @@ python run_experiment.py --gate --fault M04_update_owner
 | `results/` | Сводка, исходные решения, манифест и результаты дополнительных проверок |
 | `docs/` | Методика, интерпретация и скриншоты |
 
+## Расширение эксперимента
+
+Чтобы запустить демонстрационный пилот на исходных наборах тестов, выполните:
+
+```bash
+python extension/run_extension.py --mode pilot
+```
+
+Сводка и CSV сохраняются в `results/extension_pilot/`. Пилот проверяет три синтетических варианта авторизации, подготовленных с помощью ИИ. Для самостоятельного эксперимента используйте шаблоны [student_defects.py](extension/student_defects.py) и [STUDENT_CONTRIBUTION.md](extension/STUDENT_CONTRIBUTION.md).
+
 ## Автоматическая проверка
 
 Workflow [Reproduce experiment](.github/workflows/reproduce.yml) запускает эксперимент, дополнительные проверки и проверку сохранённого артефакта на GitHub Actions с Python 3.12. Фактический статус последнего запуска доступен на вкладке Actions. Локальная проверка не выдаётся за успешный облачный запуск.
